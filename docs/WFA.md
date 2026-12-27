@@ -1,0 +1,8 @@
+# Workflow for Agents: интеграция проекта
+
+Центральный репозиторий: https://github.com/m-amirov/workflow-for-agents, проверенный SHA 74eb02f6e58fcd793e2353593d0569cc45a6d336 (27.12.2026).
+- Принцип и структура взяты из [README](https://github.com/m-amirov/workflow-for-agents/blob/74eb02f6e58fcd793e2353593d0569cc45a6d336/README.md), [project-bootstrap](https://github.com/m-amirov/workflow-for-agents/blob/74eb02f6e58fcd793e2353593d0569cc45a6d336/playbooks/project-bootstrap.md), [Codex integration](https://github.com/m-amirov/workflow-for-agents/blob/74eb02f6e58fcd793e2353593d0569cc45a6d336/integrations/codex/README.md).
+- Установка только project scope: git-workflow и task-planning через штатный install.ps1. DryRun → INSTALL 2 → повторный DryRun SKIP обоих. Manifest создан WFA; не изменять вручную. Остальные WFA навыки не импортированы. Общие правила в корневом AGENTS.md адаптированы к текущему этапу.
+- Локальные brain-* навыки не принадлежат WFA manifest, не перезаписывать при sync, не устанавливать глобально. При необходимости дополнительных навыков — dry-run адресно и не изменять unmanaged файлы. Не изменять исходный центральный репозиторий или глобальный HOME.
+- Ссылки общих Skills на центральные playbooks/scripts могут относиться к WFA checkout, не этому проекту; использовать pinned upstream. Не запускать маршрутизацию gamedev сейчас.
+- Центральный project profile не создавался: менять WFA (общую библиотеку) нужно только при отдельном согласованном запросе. Обнаружение/поведение Skills в новой сессии Codex еще не проверено; структурная проверка не заменяет проверку применения.

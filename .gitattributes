@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+# Preserve WFA installer byte-level digests across Windows and Linux checkouts.
+.agents/skills/git-workflow/** -text whitespace=cr-at-eol,-blank-at-eof
+.agents/skills/task-planning/** -text whitespace=cr-at-eol,-blank-at-eof
+.agents/skills/.workflow-for-agents.manifest.json -text whitespace=cr-at-eol,-blank-at-eof
+.agents/skills/make-interfaces-feel-better/** -text whitespace=cr-at-eol,-blank-at-eof
+.agents/skills/avoid-ai-writing/references/** -text whitespace=cr-at-eol,-blank-at-eof
+.agents/skills/avoid-ai-writing/LICENSE -text whitespace=cr-at-eol,-blank-at-eof

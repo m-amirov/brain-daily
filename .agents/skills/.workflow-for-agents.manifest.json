@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "source": "workflow-for-agents",
+  "installed": [
+    {
+      "name": "git-workflow",
+      "sourceRelative": "skills/development/git-workflow",
+      "sourceVersion": "0a5a90de9718cbab91d232c6f62ea736692677d9cd85e254018ca1792986fbb8",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7efcd727b234fba6a986cb172ef247424645a80785665e2018c53f378766dbff"
+        }
+      ]
+    },
+    {
+      "name": "task-planning",
+      "sourceRelative": "skills/core/task-planning",
+      "sourceVersion": "3a33f17ef2dfb519617e4e32d49aea75828645f4487cb55f077ad8a0411b2386",
+      "files": [
+        {
+          "path": "references/adaptive-routing.md",
+          "sha256": "2e65fff9f0916eeff0135dd5493b67f96bb690060f1a907c4a6f9abe1e1f47cf"
+        },
+        {
+          "path": "references/gamedev-router/agents/openai.yaml",
+          "sha256": "ca5fe0e344545ed269acccce7385deaadcfc42833e5b2addf4dea1d6c7c539d2"
+        },
+        {
+          "path": "references/gamedev-router/references/custom-engines.md",
+          "sha256": "b38106cd7f9706283b41a764cd0686d31bef96a9d60a1ad80c7636b4f23ad310"
+        },
+        {
+          "path": "references/gamedev-router/references/engine-detection.md",
+          "sha256": "063cb652ad2ceb05f0e589d55d9a779beeac0896771663b563999d8f1e3086c6"
+        },
+        {
+          "path": "references/gamedev-router/references/routing-table.md",
+          "sha256": "e48011ff7b2b79ea2f44192a3f5064861b334c0ad42b5cd820f9ae2696611b13"
+        },
+        {
+          "path": "references/gamedev-router/UPSTREAM.md",
+          "sha256": "31f0c9cfe8e01d4633e8f7d94db56b1c059c4cb7e9661aa82e7f5ebab532c849"
+        },
+        {
+          "path": "references/gamedev-router/WFA-ROUTING.md",
+          "sha256": "3908b11d987e4999b2c6a118c12d3c58ebd661f8e1ef4d4a4c4acfb4956311c9"
+        },
+        {
+          "path": "references/ludory-compatibility.md",
+          "sha256": "3f0ee7b69c17d91ad4d1423d9debd8a4939e4f41a7ace8b431d8fe7e113ac5bf"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "0eb391688f31aa07bddae495195478408cf6f8ae68b8cd3b89d72f00037fb790"
+        }
+      ]
+    }
+  ]
+}
