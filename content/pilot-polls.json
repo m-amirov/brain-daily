@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "status": "draft",
+  "polls": [
+    {
+      "puzzle_id": "BD-001",
+      "revision": 1,
+      "question": "Какой вариант верный?",
+      "anonymous": true,
+      "multiple": false,
+      "options": [
+        "1. Зелёный · Белый · Янтарный · Синий",
+        "2. Белый · Зелёный · Янтарный · Синий",
+        "3. Зелёный · Янтарный · Синий · Белый"
+      ]
+    },
+    {
+      "puzzle_id": "BD-004",
+      "revision": 1,
+      "question": "Какой вариант верный?",
+      "anonymous": true,
+      "multiple": false,
+      "options": [
+        "1. Б2",
+        "2. В3",
+        "3. Г4"
+      ]
+    },
+    {
+      "puzzle_id": "BD-002",
+      "revision": 1,
+      "question": "Какой вариант верный?",
+      "anonymous": true,
+      "multiple": false,
+      "options": [
+        "1. 125",
+        "2. 521",
+        "3. 341"
+      ]
+    },
+    {
+      "puzzle_id": "BD-005",
+      "revision": 1,
+      "question": "Какой вариант верный?",
+      "anonymous": true,
+      "multiple": false,
+      "options": [
+        "1. А и Г",
+        "2. Б и Д",
+        "3. В и Е"
+      ]
+    },
+    {
+      "puzzle_id": "BD-003",
+      "revision": 1,
+      "question": "Какой вариант верный?",
+      "anonymous": true,
+      "multiple": false,
+      "options": [
+        "1. Парк · Музей · Библиотека · Вокзал",
+        "2. Музей · Библиотека · Вокзал · Парк",
+        "3. Библиотека · Вокзал · Парк · Музей"
+      ]
+    },
+    {
+      "puzzle_id": "BD-006",
+      "revision": 1,
+      "question": "Какой вариант верный?",
+      "anonymous": true,
+      "multiple": false,
+      "options": [
+        "1. В",
+        "2. Б",
+        "3. А",
+        "4. Г"
+      ]
+    }
+  ]
+}

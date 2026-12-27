@@ -7,7 +7,7 @@
 ## Начать здесь
 - [AGENTS.md](AGENTS.md) — обязательные правила.
 - [Концепция](docs/CONCEPT.md), [план пилота](docs/PILOT.md), [исследование рынка](docs/MARKET.md), [кандидаты обнаружения](docs/DISCOVERY.md).
-- [База шести задач](content/pilot.json), [черновики постов](content/pilot-posts.md), [правила формата](docs/CONTENT.md).
+- [База шести задач](content/pilot.json), [черновики постов](content/pilot-posts.md), [варианты опросов](content/pilot-polls.json), [правила формата](docs/CONTENT.md), [генерация и приёмка визуалов](docs/VISUALS.md).
 - [Визуальные карточки](content/cards/) — приватные черновики, вопросы и разборы отдельно.
 - [Метрики](analytics/README.md), [журнал](analytics/pilot-observations.csv).
 - [Интеграция Workflow for Agents](docs/WFA.md), [.agents/skills/](.agents/skills/), [внешние анти-нейрослоп-навыки](docs/EXTERNAL_SKILLS.md).
