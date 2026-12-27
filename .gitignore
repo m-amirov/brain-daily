@@ -7,3 +7,10 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+# Local visual exploration, not published assets
+content/visuals/style-options/
+content/visuals/comic-series/
+content/visuals/brain-daily-avatar-v*.png
+content/visuals/brain-daily-vk-cover*.png
+content/visuals/avatar-preview-48.png
